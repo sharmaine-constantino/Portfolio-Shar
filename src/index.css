@@ -1,0 +1,15 @@
+/* Load the font from Google */
+@import url('https://fonts.googleapis.com/css2?family=Qwitcher+Grypen:wght@400;700&display=swap');
+
+/* Tailwind v4 theme variables */
+@theme {
+    --font-sans: "Qwitcher Grypen", cursive;
+    --font-body: "Poppins", sans-serif;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+@import "tailwindcss";
